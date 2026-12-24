@@ -1,10 +1,10 @@
 {
  "from": "20261017",
- "built_at": "2026-12-23T20:00:09",
+ "built_at": "2026-12-24T20:00:09",
  "versions": {
   "model_name": "DeepOddsAI",
   "model": "3.1",
-  "service": "3.5"
+  "service": "3.6"
  },
  "days": [
   {
