@@ -1,10 +1,10 @@
 {
  "from": "20261017",
- "built_at": "2026-12-25T21:06:13",
+ "built_at": "2026-12-26T20:00:11",
  "versions": {
   "model_name": "DeepOddsAI",
   "model": "3.1",
-  "service": "3.8"
+  "service": "3.9"
  },
  "days": [
   {
@@ -1094,6 +1094,56 @@
     "model_name": "DeepOddsAI",
     "model": "3.1",
     "service": "3.4"
+   },
+   "list_form": 4
+  },
+  {
+   "date": "20261226",
+   "races": 24,
+   "races_all": 24,
+   "excluded_backfill": 0,
+   "tiers": {
+    "pick": {
+     "bets": 0,
+     "hits": 0,
+     "stake": 0,
+     "ret": 0
+    },
+    "rec": {
+     "bets": 34,
+     "hits": 3,
+     "stake": 3400,
+     "ret": 1670
+    },
+    "top1": {
+     "bets": 0,
+     "hits": 0,
+     "stake": 0,
+     "ret": 0
+    },
+    "longshots": {
+     "bets": 49,
+     "hits": 1,
+     "stake": 12100,
+     "ret": 5070
+    },
+    "all": {
+     "bets": 83,
+     "hits": 4,
+     "stake": 15500,
+     "ret": 6740
+    }
+   },
+   "g1hit": {
+    "bets": 0,
+    "hits": 0,
+    "stake": 0,
+    "ret": 0
+   },
+   "versions": {
+    "model_name": "DeepOddsAI",
+    "model": "3.1",
+    "service": "3.9"
    },
    "list_form": 4
   }
@@ -35709,6 +35759,1287 @@
      "hit": false,
      "refund": false,
      "odds_now": 89.30000000000001
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122609050701",
+   "course": "阪神",
+   "racenum": 1,
+   "name": "2歳未勝利",
+   "grade": "",
+   "post_time": 945,
+   "final_at": "09:41:38",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    14,
+    10,
+    4
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "1-5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 11.5
+    },
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "5-7",
+     "stake": 100,
+     "ret": 460,
+     "hit": true,
+     "refund": false,
+     "odds_now": 4.6000000000000005
+    },
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "2",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 14.100000000000001
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "4-5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 45.6
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "8",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 60.900000000000006
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122606050701",
+   "course": "中山",
+   "racenum": 1,
+   "name": "2歳未勝利",
+   "grade": "",
+   "post_time": 1000,
+   "final_at": "09:56:09",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    1,
+    14,
+    13
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "16",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 26.0
+    },
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "7-8",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 13.600000000000001
+    },
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "10",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 6.800000000000001
+    },
+    {
+     "tier": "longpick",
+     "bet": "単勝",
+     "kumi": "15",
+     "stake": 1000,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 81.10000000000001
+    },
+    {
+     "tier": "longpick",
+     "bet": "枠連",
+     "kumi": "5-8",
+     "stake": 1000,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 36.6
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122609050702",
+   "course": "阪神",
+   "racenum": 2,
+   "name": "2歳未勝利",
+   "grade": "",
+   "post_time": 1015,
+   "final_at": "10:11:06",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    3,
+    4,
+    15
+   ],
+   "bets": []
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122606050702",
+   "course": "中山",
+   "racenum": 2,
+   "name": "2歳未勝利",
+   "grade": "",
+   "post_time": 1030,
+   "final_at": "10:26:06",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    11,
+    10,
+    8
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "2-7",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 26.400000000000002
+    },
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "1",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 12.0
+    },
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "1-7",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 23.8
+    },
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "4",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 10.700000000000001
+    },
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "2-6",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 13.700000000000001
+    },
+    {
+     "tier": "longpick",
+     "bet": "枠連",
+     "kumi": "1-2",
+     "stake": 1000,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 49.0
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "2-5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 53.7
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "2-2",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 278.6
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "2-3",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 37.4
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122609050703",
+   "course": "阪神",
+   "racenum": 3,
+   "name": "2歳未勝利",
+   "grade": "",
+   "post_time": 1045,
+   "final_at": "10:41:06",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    14,
+    4,
+    8
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "6-8",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 14.8
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "2",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 78.10000000000001
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "9",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 43.2
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122606050703",
+   "course": "中山",
+   "racenum": 3,
+   "name": "2歳未勝利",
+   "grade": "",
+   "post_time": 1100,
+   "final_at": "10:56:12",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    2,
+    10,
+    14
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "1-5",
+     "stake": 100,
+     "ret": 810,
+     "hit": true,
+     "refund": false,
+     "odds_now": 12.5
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "6",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 73.10000000000001
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122609050704",
+   "course": "阪神",
+   "racenum": 4,
+   "name": "2歳未勝利",
+   "grade": "",
+   "post_time": 1115,
+   "final_at": "11:11:04",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    8,
+    6,
+    10
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "3-5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 9.0
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "5-5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 332.70000000000005
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "2-5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 37.9
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122606050704",
+   "course": "中山",
+   "racenum": 4,
+   "name": "2歳未勝利",
+   "grade": "",
+   "post_time": 1130,
+   "final_at": "11:26:07",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    11,
+    4,
+    14
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "2-7",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 5.800000000000001
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122609050705",
+   "course": "阪神",
+   "racenum": 5,
+   "name": "2歳新馬",
+   "grade": "",
+   "post_time": 1205,
+   "final_at": "12:01:06",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    9,
+    7,
+    3
+   ],
+   "bets": []
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122606050705",
+   "course": "中山",
+   "racenum": 5,
+   "name": "2歳新馬",
+   "grade": "",
+   "post_time": 1220,
+   "final_at": "12:16:06",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    3,
+    2,
+    8
+   ],
+   "bets": []
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122609050706",
+   "course": "阪神",
+   "racenum": 6,
+   "name": "2歳新馬",
+   "grade": "",
+   "post_time": 1235,
+   "final_at": "12:31:06",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    7,
+    3,
+    2
+   ],
+   "bets": [
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "4",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 51.900000000000006
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122606050706",
+   "course": "中山",
+   "racenum": 6,
+   "name": "2歳新馬",
+   "grade": "",
+   "post_time": 1250,
+   "final_at": "12:46:07",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    9,
+    13,
+    16
+   ],
+   "bets": []
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122609050707",
+   "course": "阪神",
+   "racenum": 7,
+   "name": "3歳以上2勝クラス",
+   "grade": "",
+   "post_time": 1305,
+   "final_at": "13:01:06",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    13,
+    4,
+    10
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "6-8",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 12.200000000000001
+    },
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "13",
+     "stake": 100,
+     "ret": 400,
+     "hit": true,
+     "refund": false,
+     "odds_now": 4.800000000000001
+    },
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "9",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 12.8
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "5-8",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 79.2
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "1-8",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 58.5
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "8",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 69.60000000000001
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "7",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 87.9
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122606050707",
+   "course": "中山",
+   "racenum": 7,
+   "name": "3歳以上1勝クラス",
+   "grade": "",
+   "post_time": 1320,
+   "final_at": "13:16:03",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    4,
+    17,
+    16
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "15",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 6.4
+    },
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "5-7",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 7.2
+    },
+    {
+     "tier": "rec",
+     "bet": "複勝",
+     "kumi": "1",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 13.200000000000001
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "1-7",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 59.900000000000006
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "4-7",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 35.7
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "1",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 83.10000000000001
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "6-7",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 30.400000000000002
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122609050708",
+   "course": "阪神",
+   "racenum": 8,
+   "name": "万両賞",
+   "grade": "E",
+   "post_time": 1335,
+   "final_at": "13:31:03",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    5,
+    4,
+    7
+   ],
+   "bets": []
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122606050708",
+   "course": "中山",
+   "racenum": 8,
+   "name": "3歳以上1勝クラス",
+   "grade": "",
+   "post_time": 1350,
+   "final_at": "13:46:02",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    3,
+    7,
+    4
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "2-7",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 14.8
+    },
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "14",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 10.100000000000001
+    },
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "3-7",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 24.5
+    },
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 16.1
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "15",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 89.60000000000001
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122609050709",
+   "course": "阪神",
+   "racenum": 9,
+   "name": "3歳以上2勝クラス",
+   "grade": "",
+   "post_time": 1405,
+   "final_at": "14:01:03",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    15,
+    14,
+    9
+   ],
+   "bets": [
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "2-2",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 104.30000000000001
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122606050709",
+   "course": "中山",
+   "racenum": 9,
+   "name": "ベストウィッシュカップ",
+   "grade": "E",
+   "post_time": 1420,
+   "final_at": "14:16:03",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    14,
+    5,
+    8
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "1-6",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 9.8
+    },
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "12",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 6.9
+    },
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "1",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 8.6
+    },
+    {
+     "tier": "longpick",
+     "bet": "枠連",
+     "kumi": "6-6",
+     "stake": 1000,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 181.10000000000002
+    },
+    {
+     "tier": "longpick",
+     "bet": "枠連",
+     "kumi": "3-6",
+     "stake": 1000,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 46.0
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "2-6",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 33.0
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "7",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 115.7
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "11",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 48.300000000000004
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122609050710",
+   "course": "阪神",
+   "racenum": 10,
+   "name": "摩耶ステークス",
+   "grade": "E",
+   "post_time": 1445,
+   "final_at": "14:41:26",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    9,
+    2,
+    3
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "4-5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 13.700000000000001
+    },
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "5-5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 14.4
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "2-5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 39.1
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "2-4",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 126.0
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122606050710",
+   "course": "中山",
+   "racenum": 10,
+   "name": "農林水産省賞典　中山大障害",
+   "grade": "F",
+   "post_time": 1501,
+   "final_at": "14:56:04",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    8,
+    4,
+    3
+   ],
+   "bets": [
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "4-7",
+     "stake": 100,
+     "ret": 5070,
+     "hit": true,
+     "refund": false,
+     "odds_now": 47.5
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122609050711",
+   "course": "阪神",
+   "racenum": 11,
+   "name": "阪神カップ",
+   "grade": "B",
+   "post_time": 1520,
+   "final_at": "15:16:03",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    5,
+    6,
+    1
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "9",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 27.1
+    },
+    {
+     "tier": "rec",
+     "bet": "枠連",
+     "kumi": "4-6",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 17.400000000000002
+    },
+    {
+     "tier": "longpick",
+     "bet": "枠連",
+     "kumi": "1-6",
+     "stake": 1000,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 41.5
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "11",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 54.400000000000006
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "5-6",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 29.700000000000003
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122606050711",
+   "course": "中山",
+   "racenum": 11,
+   "name": "ホープフルステークス",
+   "grade": "A",
+   "post_time": 1545,
+   "final_at": "15:41:00",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    11,
+    13,
+    2
+   ],
+   "bets": [
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "9",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 185.4
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "6",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 77.2
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122609050712",
+   "course": "阪神",
+   "racenum": 12,
+   "name": "3歳以上1勝クラス",
+   "grade": "",
+   "post_time": 1605,
+   "final_at": "16:01:00",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    13,
+    11,
+    10
+   ],
+   "bets": [
+    {
+     "tier": "rec",
+     "bet": "単勝",
+     "kumi": "5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 19.400000000000002
+    },
+    {
+     "tier": "rec",
+     "bet": "複勝",
+     "kumi": "3",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 10.9
+    },
+    {
+     "tier": "longpick",
+     "bet": "単勝",
+     "kumi": "3",
+     "stake": 1000,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 67.4
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "3-5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 61.2
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "2-5",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 64.10000000000001
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "8",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 94.60000000000001
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "15",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 177.4
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "3-6",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 41.1
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "1-3",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 55.900000000000006
+    }
+   ]
+  },
+  {
+   "date": "20261226",
+   "race_id": "2026122606050712",
+   "course": "中山",
+   "racenum": 12,
+   "name": "グレイトフルステークス",
+   "grade": "E",
+   "post_time": 1625,
+   "final_at": "16:21:03",
+   "backfill": false,
+   "posted": true,
+   "top3": [
+    1,
+    7,
+    13
+   ],
+   "bets": [
+    {
+     "tier": "longpick",
+     "bet": "単勝",
+     "kumi": "8",
+     "stake": 1000,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 199.10000000000002
+    },
+    {
+     "tier": "longshot",
+     "bet": "単勝",
+     "kumi": "4",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 102.80000000000001
+    },
+    {
+     "tier": "longshot",
+     "bet": "複勝",
+     "kumi": "8",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 28.400000000000002
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "3-7",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 53.400000000000006
+    },
+    {
+     "tier": "longshot",
+     "bet": "枠連",
+     "kumi": "2-4",
+     "stake": 100,
+     "ret": 0,
+     "hit": false,
+     "refund": false,
+     "odds_now": 103.10000000000001
     }
    ]
   }
